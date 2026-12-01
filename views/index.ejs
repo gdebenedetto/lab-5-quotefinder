@@ -10,16 +10,17 @@
    </form>
    <br>
 
-  <form action="/searchByAuthor">
-     <select name="authorId">
-      <% for (author of authors) { %>
-      <option value="<%=author.authorID%>">
-        <%=author.firstName%> <%=author.lastName%>
-        </option>
+<form action="/searchByAuthor">
+    <select name="authorId">
+        <% for (let author of authors) { %>
+            <option value="<%= author['authorId'] %>">
+                <%= author.firstName %> <%= author.lastName %>
+            </option>
         <% } %>
-     </select>
-     <button>Search by Author</button>
-   </form>
+    </select>
+
+    <button type="submit">Search by Author</button>
+</form>
    <br>
 
 <form action="/searchByCategory">

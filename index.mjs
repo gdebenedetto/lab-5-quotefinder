@@ -30,6 +30,9 @@ app.get('/', async (req, res) => {
 
     const [authors] = await conn.query(sql);
 
+    console.log("AUTHORS:", authors);
+console.log("FIRST AUTHOR:", authors[0]);
+
     let sql2 = `SELECT DISTINCT category
                 FROM q_quotes
                 ORDER BY category`;
